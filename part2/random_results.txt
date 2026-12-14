@@ -1,0 +1,20 @@
+Progress: 10000/100000
+Progress: 20000/100000
+Progress: 30000/100000
+Progress: 40000/100000
+Progress: 50000/100000
+Progress: 60000/100000
+Progress: 70000/100000
+Progress: 80000/100000
+Progress: 90000/100000
+Progress: 100000/100000
+
+Test results:
+C new matrix: 100000/100000 PASS
+C in-place: 100000/100000 PASS
+NASM new matrix: 100000/100000 PASS
+NASM in-place: 100000/100000 PASS
+Inline new matrix: 100000/100000 PASS
+Inline in-place: 100000/100000 PASS
+
+Total: 600000/600000 PASS

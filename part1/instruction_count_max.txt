@@ -1,0 +1,171 @@
+_start () at main.asm:56
+56	    movzx edi, word [rel input]
+Breakpoint 1 at 0x401042: file main.asm, line 78.
+
+Breakpoint 1, solve_base () at main.asm:78
+78	    xor eax, eax
+79	    mov ecx, 16
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+82	    mov edx, edi
+83	    and edx, 1
+84	    add eax, edx
+85	    shr edi, 1
+86	    dec ecx
+87	    jnz .base_loop
+89	    cmp eax, 8
+90	    sete al
+91	    ret
+_start () at main.asm:58
+58	    mov [rel res_base], al
+
+BASE instructions: 101
+Breakpoint 2 at 0x40105d: file main.asm, line 96.
+
+Breakpoint 2, solve_mod () at main.asm:96
+96	    xor eax, eax
+97	    mov ecx, 16
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+100	    shr di, 1
+101	    adc al, 0
+102	    loop .mod_loop
+104	    cmp al, 8
+105	    sete al
+106	    ret
+_start () at main.asm:62
+62	    mov [rel res_mod], al
+
+MOD instructions: 53
+[Inferior 1 (process 4875) exited normally]

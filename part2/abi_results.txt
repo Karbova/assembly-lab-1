@@ -1,0 +1,6 @@
+C ABI: PASS (code=0)
+NASM ABI: PASS (code=0)
+Inline ABI: PASS (code=0)
+
+Passed: 3
+Failed: 0

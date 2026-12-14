@@ -1,0 +1,177 @@
+
+codegen/clang_O1.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <solve_c>:
+   0:	55                   	push   rbp
+   1:	41 57                	push   r15
+   3:	41 56                	push   r14
+   5:	41 55                	push   r13
+   7:	41 54                	push   r12
+   9:	53                   	push   rbx
+   a:	48 83 ec 38          	sub    rsp,0x38
+   e:	48 85 f6             	test   rsi,rsi
+  11:	74 49                	je     5c <solve_c+0x5c>
+  13:	83 3e 0b             	cmp    DWORD PTR [rsi],0xb
+  16:	75 44                	jne    5c <solve_c+0x5c>
+  18:	4c 8b 66 08          	mov    r12,QWORD PTR [rsi+0x8]
+  1c:	4c 39 66 18          	cmp    QWORD PTR [rsi+0x18],r12
+  20:	73 3a                	jae    5c <solve_c+0x5c>
+  22:	4c 8b 6e 10          	mov    r13,QWORD PTR [rsi+0x10]
+  26:	4c 39 6e 20          	cmp    QWORD PTR [rsi+0x20],r13
+  2a:	73 30                	jae    5c <solve_c+0x5c>
+  2c:	48 89 fb             	mov    rbx,rdi
+  2f:	48 b8 ff ff ff ff ff 	movabs rax,0x3fffffffffffffff
+  36:	ff ff 3f 
+  39:	31 d2                	xor    edx,edx
+  3b:	49 f7 f5             	div    r13
+  3e:	49 39 c4             	cmp    r12,rax
+  41:	76 3f                	jbe    82 <solve_c+0x82>
+  43:	48 89 d8             	mov    rax,rbx
+  46:	c7 03 02 00 00 00    	mov    DWORD PTR [rbx],0x2
+  4c:	0f 57 c0             	xorps  xmm0,xmm0
+  4f:	0f 11 43 04          	movups XMMWORD PTR [rbx+0x4],xmm0
+  53:	c7 43 14 00 00 00 00 	mov    DWORD PTR [rbx+0x14],0x0
+  5a:	eb 17                	jmp    73 <solve_c+0x73>
+  5c:	c7 07 03 00 00 00    	mov    DWORD PTR [rdi],0x3
+  62:	0f 57 c0             	xorps  xmm0,xmm0
+  65:	0f 11 47 04          	movups XMMWORD PTR [rdi+0x4],xmm0
+  69:	c7 47 14 00 00 00 00 	mov    DWORD PTR [rdi+0x14],0x0
+  70:	48 89 f8             	mov    rax,rdi
+  73:	48 83 c4 38          	add    rsp,0x38
+  77:	5b                   	pop    rbx
+  78:	41 5c                	pop    r12
+  7a:	41 5d                	pop    r13
+  7c:	41 5e                	pop    r14
+  7e:	41 5f                	pop    r15
+  80:	5d                   	pop    rbp
+  81:	c3                   	ret
+  82:	49 ff cd             	dec    r13
+  85:	49 ff cc             	dec    r12
+  88:	0f 84 49 01 00 00    	je     1d7 <solve_c+0x1d7>
+  8e:	4d 85 ed             	test   r13,r13
+  91:	0f 84 40 01 00 00    	je     1d7 <solve_c+0x1d7>
+  97:	48 83 7e 28 00       	cmp    QWORD PTR [rsi+0x28],0x0
+  9c:	48 89 d8             	mov    rax,rbx
+  9f:	0f 84 45 01 00 00    	je     1ea <solve_c+0x1ea>
+  a5:	48 83 7e 30 00       	cmp    QWORD PTR [rsi+0x30],0x0
+  aa:	0f 84 3a 01 00 00    	je     1ea <solve_c+0x1ea>
+  b0:	48 83 7e 08 00       	cmp    QWORD PTR [rsi+0x8],0x0
+  b5:	0f 84 5f 01 00 00    	je     21a <solve_c+0x21a>
+  bb:	4c 89 6c 24 10       	mov    QWORD PTR [rsp+0x10],r13
+  c0:	4c 89 64 24 18       	mov    QWORD PTR [rsp+0x18],r12
+  c5:	48 89 44 24 20       	mov    QWORD PTR [rsp+0x20],rax
+  ca:	31 c9                	xor    ecx,ecx
+  cc:	45 31 ed             	xor    r13d,r13d
+  cf:	31 c0                	xor    eax,eax
+  d1:	48 89 44 24 08       	mov    QWORD PTR [rsp+0x8],rax
+  d6:	eb 0d                	jmp    e5 <solve_c+0xe5>
+  d8:	48 ff c1             	inc    rcx
+  db:	48 3b 4e 08          	cmp    rcx,QWORD PTR [rsi+0x8]
+  df:	0f 83 1e 01 00 00    	jae    203 <solve_c+0x203>
+  e5:	48 3b 4e 18          	cmp    rcx,QWORD PTR [rsi+0x18]
+  e9:	74 ed                	je     d8 <solve_c+0xd8>
+  eb:	31 c0                	xor    eax,eax
+  ed:	48 89 4c 24 30       	mov    QWORD PTR [rsp+0x30],rcx
+  f2:	eb 1a                	jmp    10e <solve_c+0x10e>
+  f4:	66 66 66 2e 0f 1f 84 	data16 data16 cs nop WORD PTR [rax+rax*1+0x0]
+  fb:	00 00 00 00 00 
+ 100:	48 8b 54 24 28       	mov    rdx,QWORD PTR [rsp+0x28]
+ 105:	48 8d 42 01          	lea    rax,[rdx+0x1]
+ 109:	48 85 d2             	test   rdx,rdx
+ 10c:	75 ca                	jne    d8 <solve_c+0xd8>
+ 10e:	48 85 c0             	test   rax,rax
+ 111:	74 1d                	je     130 <solve_c+0x130>
+ 113:	48 8b 5e 20          	mov    rbx,QWORD PTR [rsi+0x20]
+ 117:	48 ff c3             	inc    rbx
+ 11a:	48 85 c0             	test   rax,rax
+ 11d:	74 18                	je     137 <solve_c+0x137>
+ 11f:	4c 8b 66 20          	mov    r12,QWORD PTR [rsi+0x20]
+ 123:	49 f7 d4             	not    r12
+ 126:	4c 03 66 10          	add    r12,QWORD PTR [rsi+0x10]
+ 12a:	eb 0f                	jmp    13b <solve_c+0x13b>
+ 12c:	0f 1f 40 00          	nop    DWORD PTR [rax+0x0]
+ 130:	31 db                	xor    ebx,ebx
+ 132:	48 85 c0             	test   rax,rax
+ 135:	75 e8                	jne    11f <solve_c+0x11f>
+ 137:	4c 8b 66 20          	mov    r12,QWORD PTR [rsi+0x20]
+ 13b:	48 89 44 24 28       	mov    QWORD PTR [rsp+0x28],rax
+ 140:	4d 85 e4             	test   r12,r12
+ 143:	75 1b                	jne    160 <solve_c+0x160>
+ 145:	eb b9                	jmp    100 <solve_c+0x100>
+ 147:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+ 14e:	00 00 
+ 150:	45 31 ed             	xor    r13d,r13d
+ 153:	48 01 eb             	add    rbx,rbp
+ 156:	49 29 ec             	sub    r12,rbp
+ 159:	48 8b 4c 24 30       	mov    rcx,QWORD PTR [rsp+0x30]
+ 15e:	74 a0                	je     100 <solve_c+0x100>
+ 160:	bd 00 10 00 00       	mov    ebp,0x1000
+ 165:	4c 29 ed             	sub    rbp,r13
+ 168:	4c 39 e5             	cmp    rbp,r12
+ 16b:	49 0f 43 ec          	cmovae rbp,r12
+ 16f:	4c 8b 74 24 08       	mov    r14,QWORD PTR [rsp+0x8]
+ 174:	4a 8d 3c b5 00 00 00 	lea    rdi,[r14*4+0x0]
+ 17b:	00 
+ 17c:	48 03 7e 30          	add    rdi,QWORD PTR [rsi+0x30]
+ 180:	48 8b 46 10          	mov    rax,QWORD PTR [rsi+0x10]
+ 184:	48 0f af c1          	imul   rax,rcx
+ 188:	48 c1 e0 02          	shl    rax,0x2
+ 18c:	48 03 46 28          	add    rax,QWORD PTR [rsi+0x28]
+ 190:	49 89 f7             	mov    r15,rsi
+ 193:	48 8d 34 98          	lea    rsi,[rax+rbx*4]
+ 197:	48 8d 14 ad 00 00 00 	lea    rdx,[rbp*4+0x0]
+ 19e:	00 
+ 19f:	e8 00 00 00 00       	call   1a4 <solve_c+0x1a4>
+			1a0: R_X86_64_PLT32	memmove-0x4
+ 1a4:	4c 89 fe             	mov    rsi,r15
+ 1a7:	49 01 ee             	add    r14,rbp
+ 1aa:	4c 89 74 24 08       	mov    QWORD PTR [rsp+0x8],r14
+ 1af:	49 01 ed             	add    r13,rbp
+ 1b2:	49 81 fd 00 10 00 00 	cmp    r13,0x1000
+ 1b9:	75 98                	jne    153 <solve_c+0x153>
+ 1bb:	48 8b 46 38          	mov    rax,QWORD PTR [rsi+0x38]
+ 1bf:	48 85 c0             	test   rax,rax
+ 1c2:	74 8c                	je     150 <solve_c+0x150>
+ 1c4:	49 8b 77 40          	mov    rsi,QWORD PTR [r15+0x40]
+ 1c8:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+ 1cd:	ff d0                	call   rax
+ 1cf:	4c 89 fe             	mov    rsi,r15
+ 1d2:	e9 79 ff ff ff       	jmp    150 <solve_c+0x150>
+ 1d7:	48 8b 46 38          	mov    rax,QWORD PTR [rsi+0x38]
+ 1db:	48 85 c0             	test   rax,rax
+ 1de:	74 5b                	je     23b <solve_c+0x23b>
+ 1e0:	48 8b 76 40          	mov    rsi,QWORD PTR [rsi+0x40]
+ 1e4:	31 ff                	xor    edi,edi
+ 1e6:	ff d0                	call   rax
+ 1e8:	eb 51                	jmp    23b <solve_c+0x23b>
+ 1ea:	0f 57 c0             	xorps  xmm0,xmm0
+ 1ed:	0f 11 00             	movups XMMWORD PTR [rax],xmm0
+ 1f0:	48 c7 40 10 00 00 00 	mov    QWORD PTR [rax+0x10],0x0
+ 1f7:	00 
+ 1f8:	c7 00 03 00 00 00    	mov    DWORD PTR [rax],0x3
+ 1fe:	e9 70 fe ff ff       	jmp    73 <solve_c+0x73>
+ 203:	4d 85 ed             	test   r13,r13
+ 206:	0f 94 c0             	sete   al
+ 209:	48 8b 5c 24 20       	mov    rbx,QWORD PTR [rsp+0x20]
+ 20e:	4c 8b 64 24 18       	mov    r12,QWORD PTR [rsp+0x18]
+ 213:	4c 8b 6c 24 10       	mov    r13,QWORD PTR [rsp+0x10]
+ 218:	eb 09                	jmp    223 <solve_c+0x223>
+ 21a:	b0 01                	mov    al,0x1
+ 21c:	31 c9                	xor    ecx,ecx
+ 21e:	48 89 4c 24 08       	mov    QWORD PTR [rsp+0x8],rcx
+ 223:	84 c0                	test   al,al
+ 225:	75 14                	jne    23b <solve_c+0x23b>
+ 227:	48 8b 46 38          	mov    rax,QWORD PTR [rsi+0x38]
+ 22b:	48 85 c0             	test   rax,rax
+ 22e:	74 0b                	je     23b <solve_c+0x23b>
+ 230:	48 8b 76 40          	mov    rsi,QWORD PTR [rsi+0x40]
+ 234:	48 8b 7c 24 08       	mov    rdi,QWORD PTR [rsp+0x8]
+ 239:	eb ab                	jmp    1e6 <solve_c+0x1e6>
+ 23b:	48 89 d8             	mov    rax,rbx
+ 23e:	48 c7 03 00 00 00 00 	mov    QWORD PTR [rbx],0x0
+ 245:	4c 89 63 08          	mov    QWORD PTR [rbx+0x8],r12
+ 249:	4c 89 6b 10          	mov    QWORD PTR [rbx+0x10],r13
+ 24d:	e9 21 fe ff ff       	jmp    73 <solve_c+0x73>

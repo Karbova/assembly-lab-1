@@ -1,0 +1,249 @@
+
+codegen/gcc_O0.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <solve_c>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 70          	sub    rsp,0x70
+   c:	48 89 7d 98          	mov    QWORD PTR [rbp-0x68],rdi
+  10:	48 89 75 90          	mov    QWORD PTR [rbp-0x70],rsi
+  14:	c7 45 e0 03 00 00 00 	mov    DWORD PTR [rbp-0x20],0x3
+  1b:	48 c7 45 e8 00 00 00 	mov    QWORD PTR [rbp-0x18],0x0
+  22:	00 
+  23:	48 c7 45 f0 00 00 00 	mov    QWORD PTR [rbp-0x10],0x0
+  2a:	00 
+  2b:	48 83 7d 90 00       	cmp    QWORD PTR [rbp-0x70],0x0
+  30:	74 0b                	je     3d <solve_c+0x3d>
+  32:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  36:	8b 00                	mov    eax,DWORD PTR [rax]
+  38:	83 f8 0b             	cmp    eax,0xb
+  3b:	74 20                	je     5d <solve_c+0x5d>
+  3d:	48 8b 4d 98          	mov    rcx,QWORD PTR [rbp-0x68]
+  41:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  45:	48 8b 55 e8          	mov    rdx,QWORD PTR [rbp-0x18]
+  49:	48 89 01             	mov    QWORD PTR [rcx],rax
+  4c:	48 89 51 08          	mov    QWORD PTR [rcx+0x8],rdx
+  50:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  54:	48 89 41 10          	mov    QWORD PTR [rcx+0x10],rax
+  58:	e9 35 03 00 00       	jmp    392 <solve_c+0x392>
+  5d:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  61:	48 8b 50 18          	mov    rdx,QWORD PTR [rax+0x18]
+  65:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  69:	48 8b 40 08          	mov    rax,QWORD PTR [rax+0x8]
+  6d:	48 39 c2             	cmp    rdx,rax
+  70:	73 15                	jae    87 <solve_c+0x87>
+  72:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  76:	48 8b 50 20          	mov    rdx,QWORD PTR [rax+0x20]
+  7a:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  7e:	48 8b 40 10          	mov    rax,QWORD PTR [rax+0x10]
+  82:	48 39 c2             	cmp    rdx,rax
+  85:	72 20                	jb     a7 <solve_c+0xa7>
+  87:	48 8b 4d 98          	mov    rcx,QWORD PTR [rbp-0x68]
+  8b:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  8f:	48 8b 55 e8          	mov    rdx,QWORD PTR [rbp-0x18]
+  93:	48 89 01             	mov    QWORD PTR [rcx],rax
+  96:	48 89 51 08          	mov    QWORD PTR [rcx+0x8],rdx
+  9a:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  9e:	48 89 41 10          	mov    QWORD PTR [rcx+0x10],rax
+  a2:	e9 eb 02 00 00       	jmp    392 <solve_c+0x392>
+  a7:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  ab:	48 8b 48 08          	mov    rcx,QWORD PTR [rax+0x8]
+  af:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  b3:	48 8b 78 10          	mov    rdi,QWORD PTR [rax+0x10]
+  b7:	48 b8 ff ff ff ff ff 	movabs rax,0x3fffffffffffffff
+  be:	ff ff 3f 
+  c1:	ba 00 00 00 00       	mov    edx,0x0
+  c6:	48 f7 f7             	div    rdi
+  c9:	48 39 c8             	cmp    rax,rcx
+  cc:	73 27                	jae    f5 <solve_c+0xf5>
+  ce:	c7 45 e0 02 00 00 00 	mov    DWORD PTR [rbp-0x20],0x2
+  d5:	48 8b 4d 98          	mov    rcx,QWORD PTR [rbp-0x68]
+  d9:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  dd:	48 8b 55 e8          	mov    rdx,QWORD PTR [rbp-0x18]
+  e1:	48 89 01             	mov    QWORD PTR [rcx],rax
+  e4:	48 89 51 08          	mov    QWORD PTR [rcx+0x8],rdx
+  e8:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  ec:	48 89 41 10          	mov    QWORD PTR [rcx+0x10],rax
+  f0:	e9 9d 02 00 00       	jmp    392 <solve_c+0x392>
+  f5:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+  f9:	48 8b 40 08          	mov    rax,QWORD PTR [rax+0x8]
+  fd:	48 83 e8 01          	sub    rax,0x1
+ 101:	48 89 45 e8          	mov    QWORD PTR [rbp-0x18],rax
+ 105:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 109:	48 8b 40 10          	mov    rax,QWORD PTR [rax+0x10]
+ 10d:	48 83 e8 01          	sub    rax,0x1
+ 111:	48 89 45 f0          	mov    QWORD PTR [rbp-0x10],rax
+ 115:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+ 119:	48 85 c0             	test   rax,rax
+ 11c:	74 09                	je     127 <solve_c+0x127>
+ 11e:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+ 122:	48 85 c0             	test   rax,rax
+ 125:	75 4e                	jne    175 <solve_c+0x175>
+ 127:	c7 45 e0 00 00 00 00 	mov    DWORD PTR [rbp-0x20],0x0
+ 12e:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 132:	48 8b 40 38          	mov    rax,QWORD PTR [rax+0x38]
+ 136:	48 85 c0             	test   rax,rax
+ 139:	74 1a                	je     155 <solve_c+0x155>
+ 13b:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 13f:	48 8b 50 38          	mov    rdx,QWORD PTR [rax+0x38]
+ 143:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 147:	48 8b 40 40          	mov    rax,QWORD PTR [rax+0x40]
+ 14b:	48 89 c6             	mov    rsi,rax
+ 14e:	bf 00 00 00 00       	mov    edi,0x0
+ 153:	ff d2                	call   rdx
+ 155:	48 8b 4d 98          	mov    rcx,QWORD PTR [rbp-0x68]
+ 159:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+ 15d:	48 8b 55 e8          	mov    rdx,QWORD PTR [rbp-0x18]
+ 161:	48 89 01             	mov    QWORD PTR [rcx],rax
+ 164:	48 89 51 08          	mov    QWORD PTR [rcx+0x8],rdx
+ 168:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+ 16c:	48 89 41 10          	mov    QWORD PTR [rcx+0x10],rax
+ 170:	e9 1d 02 00 00       	jmp    392 <solve_c+0x392>
+ 175:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 179:	48 8b 40 28          	mov    rax,QWORD PTR [rax+0x28]
+ 17d:	48 85 c0             	test   rax,rax
+ 180:	74 0d                	je     18f <solve_c+0x18f>
+ 182:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 186:	48 8b 40 30          	mov    rax,QWORD PTR [rax+0x30]
+ 18a:	48 85 c0             	test   rax,rax
+ 18d:	75 27                	jne    1b6 <solve_c+0x1b6>
+ 18f:	48 8b 45 98          	mov    rax,QWORD PTR [rbp-0x68]
+ 193:	c7 00 03 00 00 00    	mov    DWORD PTR [rax],0x3
+ 199:	48 8b 45 98          	mov    rax,QWORD PTR [rbp-0x68]
+ 19d:	48 c7 40 08 00 00 00 	mov    QWORD PTR [rax+0x8],0x0
+ 1a4:	00 
+ 1a5:	48 8b 45 98          	mov    rax,QWORD PTR [rbp-0x68]
+ 1a9:	48 c7 40 10 00 00 00 	mov    QWORD PTR [rax+0x10],0x0
+ 1b0:	00 
+ 1b1:	e9 dc 01 00 00       	jmp    392 <solve_c+0x392>
+ 1b6:	48 c7 45 a8 00 00 00 	mov    QWORD PTR [rbp-0x58],0x0
+ 1bd:	00 
+ 1be:	48 c7 45 b0 00 00 00 	mov    QWORD PTR [rbp-0x50],0x0
+ 1c5:	00 
+ 1c6:	48 c7 45 b8 00 00 00 	mov    QWORD PTR [rbp-0x48],0x0
+ 1cd:	00 
+ 1ce:	e9 5b 01 00 00       	jmp    32e <solve_c+0x32e>
+ 1d3:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 1d7:	48 8b 40 18          	mov    rax,QWORD PTR [rax+0x18]
+ 1db:	48 39 45 b8          	cmp    QWORD PTR [rbp-0x48],rax
+ 1df:	0f 84 43 01 00 00    	je     328 <solve_c+0x328>
+ 1e5:	48 c7 45 c0 00 00 00 	mov    QWORD PTR [rbp-0x40],0x0
+ 1ec:	00 
+ 1ed:	e9 29 01 00 00       	jmp    31b <solve_c+0x31b>
+ 1f2:	48 83 7d c0 00       	cmp    QWORD PTR [rbp-0x40],0x0
+ 1f7:	74 0e                	je     207 <solve_c+0x207>
+ 1f9:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 1fd:	48 8b 40 20          	mov    rax,QWORD PTR [rax+0x20]
+ 201:	48 83 c0 01          	add    rax,0x1
+ 205:	eb 05                	jmp    20c <solve_c+0x20c>
+ 207:	b8 00 00 00 00       	mov    eax,0x0
+ 20c:	48 89 45 c8          	mov    QWORD PTR [rbp-0x38],rax
+ 210:	48 83 7d c0 00       	cmp    QWORD PTR [rbp-0x40],0x0
+ 215:	75 0a                	jne    221 <solve_c+0x221>
+ 217:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 21b:	48 8b 40 20          	mov    rax,QWORD PTR [rax+0x20]
+ 21f:	eb 17                	jmp    238 <solve_c+0x238>
+ 221:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 225:	48 8b 50 10          	mov    rdx,QWORD PTR [rax+0x10]
+ 229:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 22d:	48 8b 40 20          	mov    rax,QWORD PTR [rax+0x20]
+ 231:	48 29 c2             	sub    rdx,rax
+ 234:	48 8d 42 ff          	lea    rax,[rdx-0x1]
+ 238:	48 89 45 d0          	mov    QWORD PTR [rbp-0x30],rax
+ 23c:	e9 ca 00 00 00       	jmp    30b <solve_c+0x30b>
+ 241:	b8 00 10 00 00       	mov    eax,0x1000
+ 246:	48 2b 45 b0          	sub    rax,QWORD PTR [rbp-0x50]
+ 24a:	48 89 45 d8          	mov    QWORD PTR [rbp-0x28],rax
+ 24e:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+ 252:	48 39 45 d0          	cmp    QWORD PTR [rbp-0x30],rax
+ 256:	73 08                	jae    260 <solve_c+0x260>
+ 258:	48 8b 45 d0          	mov    rax,QWORD PTR [rbp-0x30]
+ 25c:	48 89 45 d8          	mov    QWORD PTR [rbp-0x28],rax
+ 260:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+ 264:	48 8d 14 85 00 00 00 	lea    rdx,[rax*4+0x0]
+ 26b:	00 
+ 26c:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 270:	48 8b 48 28          	mov    rcx,QWORD PTR [rax+0x28]
+ 274:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 278:	48 8b 40 10          	mov    rax,QWORD PTR [rax+0x10]
+ 27c:	48 0f af 45 b8       	imul   rax,QWORD PTR [rbp-0x48]
+ 281:	48 89 c6             	mov    rsi,rax
+ 284:	48 8b 45 c8          	mov    rax,QWORD PTR [rbp-0x38]
+ 288:	48 01 f0             	add    rax,rsi
+ 28b:	48 c1 e0 02          	shl    rax,0x2
+ 28f:	48 01 c1             	add    rcx,rax
+ 292:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 296:	48 8b 40 30          	mov    rax,QWORD PTR [rax+0x30]
+ 29a:	48 8b 75 a8          	mov    rsi,QWORD PTR [rbp-0x58]
+ 29e:	48 c1 e6 02          	shl    rsi,0x2
+ 2a2:	48 01 f0             	add    rax,rsi
+ 2a5:	48 89 ce             	mov    rsi,rcx
+ 2a8:	48 89 c7             	mov    rdi,rax
+ 2ab:	e8 00 00 00 00       	call   2b0 <solve_c+0x2b0>
+			2ac: R_X86_64_PLT32	memmove-0x4
+ 2b0:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+ 2b4:	48 01 45 a8          	add    QWORD PTR [rbp-0x58],rax
+ 2b8:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+ 2bc:	48 01 45 c8          	add    QWORD PTR [rbp-0x38],rax
+ 2c0:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+ 2c4:	48 29 45 d0          	sub    QWORD PTR [rbp-0x30],rax
+ 2c8:	48 8b 45 d8          	mov    rax,QWORD PTR [rbp-0x28]
+ 2cc:	48 01 45 b0          	add    QWORD PTR [rbp-0x50],rax
+ 2d0:	48 81 7d b0 00 10 00 	cmp    QWORD PTR [rbp-0x50],0x1000
+ 2d7:	00 
+ 2d8:	75 31                	jne    30b <solve_c+0x30b>
+ 2da:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 2de:	48 8b 40 38          	mov    rax,QWORD PTR [rax+0x38]
+ 2e2:	48 85 c0             	test   rax,rax
+ 2e5:	74 1c                	je     303 <solve_c+0x303>
+ 2e7:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 2eb:	48 8b 48 38          	mov    rcx,QWORD PTR [rax+0x38]
+ 2ef:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 2f3:	48 8b 50 40          	mov    rdx,QWORD PTR [rax+0x40]
+ 2f7:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+ 2fb:	48 89 d6             	mov    rsi,rdx
+ 2fe:	48 89 c7             	mov    rdi,rax
+ 301:	ff d1                	call   rcx
+ 303:	48 c7 45 b0 00 00 00 	mov    QWORD PTR [rbp-0x50],0x0
+ 30a:	00 
+ 30b:	48 83 7d d0 00       	cmp    QWORD PTR [rbp-0x30],0x0
+ 310:	0f 85 2b ff ff ff    	jne    241 <solve_c+0x241>
+ 316:	48 83 45 c0 01       	add    QWORD PTR [rbp-0x40],0x1
+ 31b:	48 83 7d c0 01       	cmp    QWORD PTR [rbp-0x40],0x1
+ 320:	0f 86 cc fe ff ff    	jbe    1f2 <solve_c+0x1f2>
+ 326:	eb 01                	jmp    329 <solve_c+0x329>
+ 328:	90                   	nop
+ 329:	48 83 45 b8 01       	add    QWORD PTR [rbp-0x48],0x1
+ 32e:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 332:	48 8b 40 08          	mov    rax,QWORD PTR [rax+0x8]
+ 336:	48 39 45 b8          	cmp    QWORD PTR [rbp-0x48],rax
+ 33a:	0f 82 93 fe ff ff    	jb     1d3 <solve_c+0x1d3>
+ 340:	48 83 7d b0 00       	cmp    QWORD PTR [rbp-0x50],0x0
+ 345:	74 29                	je     370 <solve_c+0x370>
+ 347:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 34b:	48 8b 40 38          	mov    rax,QWORD PTR [rax+0x38]
+ 34f:	48 85 c0             	test   rax,rax
+ 352:	74 1c                	je     370 <solve_c+0x370>
+ 354:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 358:	48 8b 48 38          	mov    rcx,QWORD PTR [rax+0x38]
+ 35c:	48 8b 45 90          	mov    rax,QWORD PTR [rbp-0x70]
+ 360:	48 8b 50 40          	mov    rdx,QWORD PTR [rax+0x40]
+ 364:	48 8b 45 a8          	mov    rax,QWORD PTR [rbp-0x58]
+ 368:	48 89 d6             	mov    rsi,rdx
+ 36b:	48 89 c7             	mov    rdi,rax
+ 36e:	ff d1                	call   rcx
+ 370:	c7 45 e0 00 00 00 00 	mov    DWORD PTR [rbp-0x20],0x0
+ 377:	48 8b 4d 98          	mov    rcx,QWORD PTR [rbp-0x68]
+ 37b:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+ 37f:	48 8b 55 e8          	mov    rdx,QWORD PTR [rbp-0x18]
+ 383:	48 89 01             	mov    QWORD PTR [rcx],rax
+ 386:	48 89 51 08          	mov    QWORD PTR [rcx+0x8],rdx
+ 38a:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+ 38e:	48 89 41 10          	mov    QWORD PTR [rcx+0x10],rax
+ 392:	48 8b 45 98          	mov    rax,QWORD PTR [rbp-0x68]
+ 396:	c9                   	leave
+ 397:	c3                   	ret

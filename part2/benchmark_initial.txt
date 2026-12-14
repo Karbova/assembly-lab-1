@@ -1,0 +1,43 @@
+C | 64x64
+Min:    0.000876 ms
+Max:    0.001028 ms
+Mean:   0.000927 ms
+Median: 0.000917 ms
+Spread: 16.54%
+
+NASM | 64x64
+Min:    0.000975 ms
+Max:    0.001137 ms
+Mean:   0.001004 ms
+Median: 0.000978 ms
+Spread: 16.58%
+
+Inline | 64x64
+Min:    0.002553 ms
+Max:    0.002814 ms
+Mean:   0.002649 ms
+Median: 0.002634 ms
+Spread: 9.94%
+
+C | 8192x8192
+Min:    16.367458 ms
+Max:    30.868375 ms
+Mean:   20.833321 ms
+Median: 20.118187 ms
+Spread: 72.08%
+
+NASM | 8192x8192
+Min:    15.191333 ms
+Max:    22.801917 ms
+Mean:   20.439496 ms
+Median: 21.085125 ms
+Spread: 36.09%
+
+Inline | 8192x8192
+Min:    33.597334 ms
+Max:    34.771125 ms
+Mean:   34.213058 ms
+Median: 34.187166 ms
+Spread: 3.43%
+
+Checksum: 5161552797087500832

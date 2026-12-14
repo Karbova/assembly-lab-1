@@ -1,0 +1,18 @@
+
+codegen/overflow_O2.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <check_int>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	b8 01 00 00 00       	mov    eax,0x1
+   9:	c3                   	ret
+   a:	66 0f 1f 44 00 00    	nop    WORD PTR [rax+rax*1+0x0]
+
+0000000000000010 <check_unsigned>:
+  10:	f3 0f 1e fa          	endbr64
+  14:	31 c0                	xor    eax,eax
+  16:	83 ff ff             	cmp    edi,0xffffffff
+  19:	0f 95 c0             	setne  al
+  1c:	c3                   	ret

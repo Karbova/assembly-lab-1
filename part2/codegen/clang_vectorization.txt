@@ -1,0 +1,16 @@
+reference.c:67:25: remark: loop not vectorized: control flow cannot be substituted for a select [-Rpass-analysis=loop-vectorize]
+   67 |                         p->progress(done, p->ctx);
+      |                         ^
+reference.c:48:13: remark: loop not vectorized: value that could not be identified as reduction is used outside the loop [-Rpass-analysis=loop-vectorize]
+   48 |             while (len > 0) {
+      |             ^
+reference.c:48:13: remark: loop not vectorized: could not determine number of loop iterations [-Rpass-analysis=loop-vectorize]
+reference.c:48:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]
+reference.c:67:25: remark: loop not vectorized: control flow cannot be substituted for a select [-Rpass-analysis=loop-vectorize]
+   67 |                         p->progress(done, p->ctx);
+      |                         ^
+reference.c:48:13: remark: loop not vectorized: value that could not be identified as reduction is used outside the loop [-Rpass-analysis=loop-vectorize]
+   48 |             while (len > 0) {
+      |             ^
+reference.c:48:13: remark: loop not vectorized: could not determine number of loop iterations [-Rpass-analysis=loop-vectorize]
+reference.c:48:13: remark: loop not vectorized [-Rpass-missed=loop-vectorize]

@@ -1,0 +1,32 @@
+
+codegen/abi_caller.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <call_solver>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   rbp
+   5:	48 89 e5             	mov    rbp,rsp
+   8:	48 83 ec 20          	sub    rsp,0x20
+   c:	48 89 7d e8          	mov    QWORD PTR [rbp-0x18],rdi
+  10:	48 89 75 e0          	mov    QWORD PTR [rbp-0x20],rsi
+  14:	64 48 8b 04 25 28 00 	mov    rax,QWORD PTR fs:0x28
+  1b:	00 00 
+  1d:	48 89 45 f8          	mov    QWORD PTR [rbp-0x8],rax
+  21:	31 c0                	xor    eax,eax
+  23:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+  27:	48 8b 55 e0          	mov    rdx,QWORD PTR [rbp-0x20]
+  2b:	48 89 d6             	mov    rsi,rdx
+  2e:	48 89 c7             	mov    rdi,rax
+  31:	e8 00 00 00 00       	call   36 <call_solver+0x36>
+			32: R_X86_64_PLT32	solve_asm-0x4
+  36:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  3a:	64 48 2b 04 25 28 00 	sub    rax,QWORD PTR fs:0x28
+  41:	00 00 
+  43:	74 05                	je     4a <call_solver+0x4a>
+  45:	e8 00 00 00 00       	call   4a <call_solver+0x4a>
+			46: R_X86_64_PLT32	__stack_chk_fail-0x4
+  4a:	48 8b 45 e8          	mov    rax,QWORD PTR [rbp-0x18]
+  4e:	c9                   	leave
+  4f:	c3                   	ret

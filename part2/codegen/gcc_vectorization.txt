@@ -1,0 +1,49 @@
+reference.c:39:26: missed: couldn't vectorize loop
+reference.c:39:26: missed: not vectorized: multiple nested loops.
+reference.c:43:36: missed: couldn't vectorize loop
+reference.c:43:36: missed: not vectorized: control flow in loop.
+reference.c:48:24: missed: couldn't vectorize loop
+reference.c:48:24: missed: not vectorized: control flow in loop.
+reference.c:5:11: note: vectorized 0 loops in function.
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:36:10: missed: statement clobbers memory: __builtin_memmove (_31, _28, _22);
+reference.c:67:25: missed: statement clobbers memory: _32 (done_75, _33);
+reference.c:76:9: missed: statement clobbers memory: _35 (done_92, _37);
+reference.c:28:13: missed: statement clobbers memory: _14 (0, _15);
+reference.c:10:16: note: ***** Analysis succeeded with vector mode V4SI
+reference.c:10:16: note: SLPing BB part
+reference.c:10:16: note: Costing subgraph: 
+reference.c:10:16: note: node 0x2384578 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: op template: <retval>.rows = _117;
+reference.c:10:16: note: 	stmt 0 <retval>.rows = _117;
+reference.c:10:16: note: 	stmt 1 <retval>.cols = _131;
+reference.c:10:16: note: 	children 0x23845f8
+reference.c:10:16: note: node 0x23845f8 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: op template: _117 = PHI <0(2), _10(37), 0(6), 0(36)>
+reference.c:10:16: note: 	stmt 0 _117 = PHI <0(2), _10(37), 0(6), 0(36)>
+reference.c:10:16: note: 	stmt 1 _131 = PHI <0(2), _12(37), 0(6), 0(36)>
+reference.c:10:16: note: 	children 0x2384678 0x23846f8 0x23848f8 0x2384978
+reference.c:10:16: note: node (constant) 0x2384678 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: 	{ 0, 0 }
+reference.c:10:16: note: node 0x23846f8 (max_nunits=2, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: op template: _10 = _3 + 18446744073709551615;
+reference.c:10:16: note: 	stmt 0 _10 = _3 + 18446744073709551615;
+reference.c:10:16: note: 	stmt 1 _12 = _5 + 18446744073709551615;
+reference.c:10:16: note: 	children 0x23847f8 0x2384878
+reference.c:10:16: note: node (external) 0x23847f8 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: 	{ _3, _5 }
+reference.c:10:16: note: node (constant) 0x2384878 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: 	{ 18446744073709551615, 18446744073709551615 }
+reference.c:10:16: note: node (constant) 0x23848f8 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: 	{ 0, 0 }
+reference.c:10:16: note: node (constant) 0x2384978 (max_nunits=1, refcnt=1) vector(2) long unsigned int
+reference.c:10:16: note: 	{ 0, 0 }
+reference.c:10:16: note: Cost model analysis: 
+reference.c:10:16: note: Cost model analysis for part in loop 0:
+  Vector cost: 72
+  Scalar cost: 32
+reference.c:10:16: missed: not vectorized: vectorization is not profitable.
+reference.c:10:16: note: ***** The result for vector mode V16QI would be the same
+reference.c:10:16: note: ***** Re-trying analysis with vector mode V8QI
+reference.c:5:11: note: ***** Analysis failed with vector mode V8QI
+reference.c:5:11: note: ***** Re-trying analysis with vector mode V4QI
+reference.c:5:11: note: ***** Analysis failed with vector mode V4QI

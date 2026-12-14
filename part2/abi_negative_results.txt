@@ -1,0 +1,8 @@
+Register violation: PASS (expected=2, actual=2)
+DF violation: PASS (expected=4, actual=4)
+SSE violation: PASS (expected=8, actual=8)
+FPU violation: PASS (expected=16, actual=16)
+Result pointer violation: PASS (expected=32, actual=32)
+
+Passed: 5
+Failed: 0

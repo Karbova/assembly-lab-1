@@ -1,0 +1,48 @@
+
+codegen/clang_counter_O2.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <copy_int>:
+   0:	85 d2                	test   edx,edx
+   2:	7e 1a                	jle    1e <copy_int+0x1e>
+   4:	89 d0                	mov    eax,edx
+   6:	31 c9                	xor    ecx,ecx
+   8:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+   f:	00 
+  10:	8b 14 8e             	mov    edx,DWORD PTR [rsi+rcx*4]
+  13:	89 14 8f             	mov    DWORD PTR [rdi+rcx*4],edx
+  16:	48 ff c1             	inc    rcx
+  19:	48 39 c8             	cmp    rax,rcx
+  1c:	75 f2                	jne    10 <copy_int+0x10>
+  1e:	c3                   	ret
+  1f:	90                   	nop
+
+0000000000000020 <copy_unsigned>:
+  20:	85 d2                	test   edx,edx
+  22:	74 1a                	je     3e <copy_unsigned+0x1e>
+  24:	89 d0                	mov    eax,edx
+  26:	31 c9                	xor    ecx,ecx
+  28:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  2f:	00 
+  30:	8b 14 8e             	mov    edx,DWORD PTR [rsi+rcx*4]
+  33:	89 14 8f             	mov    DWORD PTR [rdi+rcx*4],edx
+  36:	48 ff c1             	inc    rcx
+  39:	48 39 c8             	cmp    rax,rcx
+  3c:	75 f2                	jne    30 <copy_unsigned+0x10>
+  3e:	c3                   	ret
+  3f:	90                   	nop
+
+0000000000000040 <copy_size_t>:
+  40:	48 85 d2             	test   rdx,rdx
+  43:	74 19                	je     5e <copy_size_t+0x1e>
+  45:	31 c0                	xor    eax,eax
+  47:	66 0f 1f 84 00 00 00 	nop    WORD PTR [rax+rax*1+0x0]
+  4e:	00 00 
+  50:	8b 0c 86             	mov    ecx,DWORD PTR [rsi+rax*4]
+  53:	89 0c 87             	mov    DWORD PTR [rdi+rax*4],ecx
+  56:	48 ff c0             	inc    rax
+  59:	48 39 c2             	cmp    rdx,rax
+  5c:	75 f2                	jne    50 <copy_size_t+0x10>
+  5e:	c3                   	ret

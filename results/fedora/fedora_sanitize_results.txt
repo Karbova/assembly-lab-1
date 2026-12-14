@@ -1,0 +1,75 @@
+make -C part2 sanitize
+make[1]: Entering directory '/root/lab1/part2'
+gcc -Wall -Wextra -std=c11 -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all test_random.c reference.c inline.c solve.o -o test_random_san
+gcc -Wall -Wextra -std=c11 -O1 -g -fsanitize=address,undefined -fno-omit-frame-pointer -fno-sanitize-recover=all test_edge.c reference.c inline.c solve.o -o test_edge_san
+./test_random_san
+Progress: 10000/100000
+Progress: 20000/100000
+Progress: 30000/100000
+Progress: 40000/100000
+Progress: 50000/100000
+Progress: 60000/100000
+Progress: 70000/100000
+Progress: 80000/100000
+Progress: 90000/100000
+Progress: 100000/100000
+
+Test results:
+C new matrix: 100000/100000 PASS
+C in-place: 100000/100000 PASS
+NASM new matrix: 100000/100000 PASS
+NASM in-place: 100000/100000 PASS
+Inline new matrix: 100000/100000 PASS
+Inline in-place: 100000/100000 PASS
+
+Total: 600000/600000 PASS
+./test_edge_san
+
+=== C ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+=== NASM ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+=== Inline ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+Passed: 39
+Failed: 0
+make[1]: Leaving directory '/root/lab1/part2'

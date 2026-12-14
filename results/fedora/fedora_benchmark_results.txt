@@ -1,0 +1,141 @@
+GCC -O0 | 64x64
+Min:    0.001398 ms
+Max:    0.004271 ms
+Mean:   0.002162 ms
+Median: 0.001791 ms
+Spread: 160.40%
+
+GCC -O1 | 64x64
+Min:    0.000932 ms
+Max:    0.001453 ms
+Mean:   0.001185 ms
+Median: 0.001145 ms
+Spread: 45.46%
+
+GCC -O2 | 64x64
+Min:    0.000865 ms
+Max:    0.001419 ms
+Mean:   0.001046 ms
+Median: 0.000974 ms
+Spread: 56.84%
+
+GCC -O3 | 64x64
+Min:    0.000828 ms
+Max:    0.000926 ms
+Mean:   0.000875 ms
+Median: 0.000869 ms
+Spread: 11.28%
+
+Clang -O0 | 64x64
+Min:    0.001724 ms
+Max:    0.002322 ms
+Mean:   0.001904 ms
+Median: 0.001820 ms
+Spread: 32.87%
+
+Clang -O1 | 64x64
+Min:    0.000869 ms
+Max:    0.000967 ms
+Mean:   0.000908 ms
+Median: 0.000899 ms
+Spread: 10.84%
+
+Clang -O2 | 64x64
+Min:    0.000850 ms
+Max:    0.001238 ms
+Mean:   0.000949 ms
+Median: 0.000862 ms
+Spread: 45.02%
+
+Clang -O3 | 64x64
+Min:    0.000750 ms
+Max:    0.001167 ms
+Mean:   0.000816 ms
+Median: 0.000769 ms
+Spread: 54.34%
+
+NASM | 64x64
+Min:    0.000967 ms
+Max:    0.000987 ms
+Mean:   0.000972 ms
+Median: 0.000972 ms
+Spread: 2.05%
+
+Inline | 64x64
+Min:    0.002459 ms
+Max:    0.002909 ms
+Mean:   0.002612 ms
+Median: 0.002570 ms
+Spread: 17.52%
+
+GCC -O0 | 8192x8192
+Min:    15.391708 ms
+Max:    26.391250 ms
+Mean:   17.804225 ms
+Median: 16.597188 ms
+Spread: 66.27%
+
+GCC -O1 | 8192x8192
+Min:    15.127250 ms
+Max:    16.722125 ms
+Mean:   15.577350 ms
+Median: 15.558458 ms
+Spread: 10.25%
+
+GCC -O2 | 8192x8192
+Min:    14.915125 ms
+Max:    34.903667 ms
+Mean:   19.700925 ms
+Median: 17.122917 ms
+Spread: 116.74%
+
+GCC -O3 | 8192x8192
+Min:    15.318209 ms
+Max:    16.605125 ms
+Mean:   16.002562 ms
+Median: 16.086396 ms
+Spread: 8.00%
+
+Clang -O0 | 8192x8192
+Min:    14.872334 ms
+Max:    23.658208 ms
+Mean:   17.074567 ms
+Median: 16.181625 ms
+Spread: 54.30%
+
+Clang -O1 | 8192x8192
+Min:    14.680458 ms
+Max:    16.645417 ms
+Mean:   16.070738 ms
+Median: 16.377792 ms
+Spread: 12.00%
+
+Clang -O2 | 8192x8192
+Min:    15.685334 ms
+Max:    17.372750 ms
+Mean:   16.249929 ms
+Median: 16.199062 ms
+Spread: 10.42%
+
+Clang -O3 | 8192x8192
+Min:    15.256583 ms
+Max:    16.591208 ms
+Mean:   15.703779 ms
+Median: 15.523771 ms
+Spread: 8.60%
+
+NASM | 8192x8192
+Min:    15.215125 ms
+Max:    19.926042 ms
+Mean:   16.290158 ms
+Median: 16.032583 ms
+Spread: 29.38%
+
+Inline | 8192x8192
+Min:    35.417708 ms
+Max:    38.668792 ms
+Mean:   36.567746 ms
+Median: 36.317667 ms
+Spread: 8.95%
+
+Checksum: 17205175990291669440

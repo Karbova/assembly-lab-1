@@ -1,0 +1,8 @@
+make -C part1 all
+make[1]: Entering directory '/root/lab1/part1'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/root/lab1/part1'
+make -C part2 all
+make[1]: Entering directory '/root/lab1/part2'
+make[1]: Nothing to be done for 'all'.
+make[1]: Leaving directory '/root/lab1/part2'

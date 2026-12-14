@@ -1,0 +1,48 @@
+
+main:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000401000 <_start>:
+  401000:	0f b7 3d f9 0f 00 00 	movzx  edi,WORD PTR [rip+0xff9]        # 402000 <input>
+  401007:	e8 36 00 00 00       	call   401042 <solve_base>
+  40100c:	88 05 f0 0f 00 00    	mov    BYTE PTR [rip+0xff0],al        # 402002 <res_base>
+  401012:	0f b7 3d e7 0f 00 00 	movzx  edi,WORD PTR [rip+0xfe7]        # 402000 <input>
+  401019:	e8 3f 00 00 00       	call   40105d <solve_mod>
+  40101e:	88 05 df 0f 00 00    	mov    BYTE PTR [rip+0xfdf],al        # 402003 <res_mod>
+  401024:	3a 05 d8 0f 00 00    	cmp    al,BYTE PTR [rip+0xfd8]        # 402002 <res_base>
+  40102a:	0f 94 05 d3 0f 00 00 	sete   BYTE PTR [rip+0xfd3]        # 402004 <ok>
+  401031:	0f b6 3d cc 0f 00 00 	movzx  edi,BYTE PTR [rip+0xfcc]        # 402004 <ok>
+  401038:	83 f7 01             	xor    edi,0x1
+  40103b:	b8 3c 00 00 00       	mov    eax,0x3c
+
+0000000000401040 <done>:
+  401040:	0f 05                	syscall
+
+0000000000401042 <solve_base>:
+  401042:	31 c0                	xor    eax,eax
+  401044:	b9 10 00 00 00       	mov    ecx,0x10
+
+0000000000401049 <solve_base.base_loop>:
+  401049:	89 fa                	mov    edx,edi
+  40104b:	83 e2 01             	and    edx,0x1
+  40104e:	01 d0                	add    eax,edx
+  401050:	d1 ef                	shr    edi,1
+  401052:	ff c9                	dec    ecx
+  401054:	75 f3                	jne    401049 <solve_base.base_loop>
+  401056:	83 f8 08             	cmp    eax,0x8
+  401059:	0f 94 c0             	sete   al
+  40105c:	c3                   	ret
+
+000000000040105d <solve_mod>:
+  40105d:	31 c0                	xor    eax,eax
+  40105f:	b9 10 00 00 00       	mov    ecx,0x10
+
+0000000000401064 <solve_mod.mod_loop>:
+  401064:	66 d1 ef             	shr    di,1
+  401067:	14 00                	adc    al,0x0
+  401069:	e2 f9                	loop   401064 <solve_mod.mod_loop>
+  40106b:	3c 08                	cmp    al,0x8
+  40106d:	0f 94 c0             	sete   al
+  401070:	c3                   	ret

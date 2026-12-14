@@ -1,0 +1,79 @@
+
+codegen/clang_counter_O0.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <copy_int>:
+   0:	55                   	push   rbp
+   1:	48 89 e5             	mov    rbp,rsp
+   4:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+   8:	48 89 75 f0          	mov    QWORD PTR [rbp-0x10],rsi
+   c:	89 55 ec             	mov    DWORD PTR [rbp-0x14],edx
+   f:	c7 45 e8 00 00 00 00 	mov    DWORD PTR [rbp-0x18],0x0
+  16:	8b 45 e8             	mov    eax,DWORD PTR [rbp-0x18]
+  19:	3b 45 ec             	cmp    eax,DWORD PTR [rbp-0x14]
+  1c:	0f 8d 24 00 00 00    	jge    46 <copy_int+0x46>
+  22:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  26:	48 63 4d e8          	movsxd rcx,DWORD PTR [rbp-0x18]
+  2a:	8b 14 88             	mov    edx,DWORD PTR [rax+rcx*4]
+  2d:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  31:	48 63 4d e8          	movsxd rcx,DWORD PTR [rbp-0x18]
+  35:	89 14 88             	mov    DWORD PTR [rax+rcx*4],edx
+  38:	8b 45 e8             	mov    eax,DWORD PTR [rbp-0x18]
+  3b:	83 c0 01             	add    eax,0x1
+  3e:	89 45 e8             	mov    DWORD PTR [rbp-0x18],eax
+  41:	e9 d0 ff ff ff       	jmp    16 <copy_int+0x16>
+  46:	5d                   	pop    rbp
+  47:	c3                   	ret
+  48:	0f 1f 84 00 00 00 00 	nop    DWORD PTR [rax+rax*1+0x0]
+  4f:	00 
+
+0000000000000050 <copy_unsigned>:
+  50:	55                   	push   rbp
+  51:	48 89 e5             	mov    rbp,rsp
+  54:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+  58:	48 89 75 f0          	mov    QWORD PTR [rbp-0x10],rsi
+  5c:	89 55 ec             	mov    DWORD PTR [rbp-0x14],edx
+  5f:	c7 45 e8 00 00 00 00 	mov    DWORD PTR [rbp-0x18],0x0
+  66:	8b 45 e8             	mov    eax,DWORD PTR [rbp-0x18]
+  69:	3b 45 ec             	cmp    eax,DWORD PTR [rbp-0x14]
+  6c:	0f 83 22 00 00 00    	jae    94 <copy_unsigned+0x44>
+  72:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  76:	8b 4d e8             	mov    ecx,DWORD PTR [rbp-0x18]
+  79:	8b 14 88             	mov    edx,DWORD PTR [rax+rcx*4]
+  7c:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  80:	8b 4d e8             	mov    ecx,DWORD PTR [rbp-0x18]
+  83:	89 14 88             	mov    DWORD PTR [rax+rcx*4],edx
+  86:	8b 45 e8             	mov    eax,DWORD PTR [rbp-0x18]
+  89:	83 c0 01             	add    eax,0x1
+  8c:	89 45 e8             	mov    DWORD PTR [rbp-0x18],eax
+  8f:	e9 d2 ff ff ff       	jmp    66 <copy_unsigned+0x16>
+  94:	5d                   	pop    rbp
+  95:	c3                   	ret
+  96:	66 2e 0f 1f 84 00 00 	cs nop WORD PTR [rax+rax*1+0x0]
+  9d:	00 00 00 
+
+00000000000000a0 <copy_size_t>:
+  a0:	55                   	push   rbp
+  a1:	48 89 e5             	mov    rbp,rsp
+  a4:	48 89 7d f8          	mov    QWORD PTR [rbp-0x8],rdi
+  a8:	48 89 75 f0          	mov    QWORD PTR [rbp-0x10],rsi
+  ac:	48 89 55 e8          	mov    QWORD PTR [rbp-0x18],rdx
+  b0:	48 c7 45 e0 00 00 00 	mov    QWORD PTR [rbp-0x20],0x0
+  b7:	00 
+  b8:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  bc:	48 3b 45 e8          	cmp    rax,QWORD PTR [rbp-0x18]
+  c0:	0f 83 27 00 00 00    	jae    ed <copy_size_t+0x4d>
+  c6:	48 8b 45 f0          	mov    rax,QWORD PTR [rbp-0x10]
+  ca:	48 8b 4d e0          	mov    rcx,QWORD PTR [rbp-0x20]
+  ce:	8b 14 88             	mov    edx,DWORD PTR [rax+rcx*4]
+  d1:	48 8b 45 f8          	mov    rax,QWORD PTR [rbp-0x8]
+  d5:	48 8b 4d e0          	mov    rcx,QWORD PTR [rbp-0x20]
+  d9:	89 14 88             	mov    DWORD PTR [rax+rcx*4],edx
+  dc:	48 8b 45 e0          	mov    rax,QWORD PTR [rbp-0x20]
+  e0:	48 83 c0 01          	add    rax,0x1
+  e4:	48 89 45 e0          	mov    QWORD PTR [rbp-0x20],rax
+  e8:	e9 cb ff ff ff       	jmp    b8 <copy_size_t+0x18>
+  ed:	5d                   	pop    rbp
+  ee:	c3                   	ret

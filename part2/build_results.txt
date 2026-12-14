@@ -1,0 +1,11 @@
+gcc -Wall -Wextra -std=c11 -O2 -g -c main.c -o main.o
+gcc -Wall -Wextra -std=c11 -O2 -g -c reference.c -o reference.o
+gcc -Wall -Wextra -std=c11 -O2 -g -c inline.c -o inline.o
+gcc -Wall -Wextra -std=c11 -O2 -g gen_offsets.c -o gen_offsets
+./gen_offsets > offsets.inc
+nasm -f elf64 -g -F dwarf solve.asm -o solve.o
+gcc main.o reference.o inline.o solve.o -o lab
+ar rcs liblab.a solve.o
+gcc main.o reference.o inline.o liblab.a -o lab_static
+gcc -shared -Wl,-soname,liblab.so -o liblab.so solve.o
+gcc main.o reference.o inline.o -L. -llab -Wl,-rpath,'$ORIGIN' -o lab_dynamic

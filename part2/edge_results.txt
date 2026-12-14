@@ -1,0 +1,48 @@
+
+=== C ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+=== NASM ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+=== Inline ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+Passed: 39
+Failed: 0

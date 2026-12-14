@@ -1,0 +1,3 @@
+	liblab.so => /root/lab1/part2/./liblab.so (0x00007fffff7b8000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fffff5a2000)
+	/lib64/ld-linux-x86-64.so.2 (0x00007ffffffc6000)

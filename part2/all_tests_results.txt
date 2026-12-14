@@ -1,0 +1,436 @@
+gcc -Wall -Wextra -std=c11 -O2 -g test_basic.c reference.o -o test_basic
+gcc -Wall -Wextra -std=c11 -O2 -g test_asm.c solve.o -o test_asm
+gcc -Wall -Wextra -std=c11 -O2 -g test_inline.c inline.o -o test_inline
+gcc -Wall -Wextra -std=c11 -O2 -g test_random.c reference.o inline.o solve.o -o test_random
+gcc -Wall -Wextra -std=c11 -O2 -g test_edge.c reference.o inline.o solve.o -o test_edge
+nasm -f elf64 -g -F dwarf hostile.asm -o hostile.o
+gcc -Wall -Wextra -std=c11 -O2 -g test_callback.c reference.o inline.o solve.o hostile.o -o test_callback
+nasm -f elf64 -g -F dwarf abi_check.asm -o abi_check.o
+gcc -Wall -Wextra -std=c11 -O2 -g test_abi.c reference.o inline.o solve.o abi_check.o -o test_abi
+gcc -Wall -Wextra -std=c11 -O2 -g test_abi_extended.c reference.o inline.o solve.o abi_check.o -o test_abi_extended
+nasm -f elf64 -g -F dwarf abi_bad.asm -o abi_bad.o
+gcc -Wall -Wextra -std=c11 -O2 -g test_abi_negative.c abi_check.o abi_bad.o -o test_abi_negative
+gcc -Wall -Wextra -std=c11 -O2 -g test_guard.c reference.o inline.o solve.o -o test_guard
+gcc -Wall -Wextra -std=c11 -O2 -g test_cli.c -o test_cli
+=== BASIC C TESTS ===
+./test_basic
+New matrix: PASS
+In-place: PASS
+Invalid row: PASS
+=== BASIC NASM TESTS ===
+./test_asm
+New matrix: PASS
+In-place: PASS
+Invalid row: PASS
+=== BASIC INLINE TESTS ===
+./test_inline
+New matrix: PASS
+In-place: PASS
+Invalid row: PASS
+=== RANDOM TESTS ===
+./test_random
+Progress: 10000/100000
+Progress: 20000/100000
+Progress: 30000/100000
+Progress: 40000/100000
+Progress: 50000/100000
+Progress: 60000/100000
+Progress: 70000/100000
+Progress: 80000/100000
+Progress: 90000/100000
+Progress: 100000/100000
+
+Test results:
+C new matrix: 100000/100000 PASS
+C in-place: 100000/100000 PASS
+NASM new matrix: 100000/100000 PASS
+NASM in-place: 100000/100000 PASS
+Inline new matrix: 100000/100000 PASS
+Inline in-place: 100000/100000 PASS
+
+Total: 600000/600000 PASS
+=== EDGE TESTS ===
+./test_edge
+
+=== C ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+=== NASM ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+=== Inline ===
+Extreme int32 values: PASS
+Matrix 1x1: PASS
+Matrix 1x3: PASS
+Matrix 3x1: PASS
+Zero rows: PASS
+Zero columns: PASS
+Invalid row: PASS
+Invalid column: PASS
+Invalid tag: PASS
+NULL input: PASS
+NULL source: PASS
+NULL destination: PASS
+Size overflow: PASS
+
+Passed: 39
+Failed: 0
+=== CALLBACK TESTS ===
+./test_callback
+C 1x1 new: PASS (calls=1, done=0)
+C 1x1 in-place: PASS (calls=1, done=0)
+C 2x2 new: PASS (calls=1, done=1)
+C 2x2 in-place: PASS (calls=1, done=1)
+C 2x4096 new: PASS (calls=1, done=4095)
+C 2x4096 in-place: PASS (calls=1, done=4095)
+C 2x4097 new: PASS (calls=1, done=4096)
+C 2x4097 in-place: PASS (calls=1, done=4096)
+C 2x4098 new: PASS (calls=2, done=4097)
+C 2x4098 in-place: PASS (calls=2, done=4097)
+C 129x129 new: PASS (calls=4, done=16384)
+C 129x129 in-place: PASS (calls=4, done=16384)
+C 1000x1000 new: PASS (calls=244, done=998001)
+C 1000x1000 in-place: PASS (calls=244, done=998001)
+NASM 1x1 new: PASS (calls=1, done=0)
+NASM 1x1 in-place: PASS (calls=1, done=0)
+NASM 2x2 new: PASS (calls=1, done=1)
+NASM 2x2 in-place: PASS (calls=1, done=1)
+NASM 2x4096 new: PASS (calls=1, done=4095)
+NASM 2x4096 in-place: PASS (calls=1, done=4095)
+NASM 2x4097 new: PASS (calls=1, done=4096)
+NASM 2x4097 in-place: PASS (calls=1, done=4096)
+NASM 2x4098 new: PASS (calls=2, done=4097)
+NASM 2x4098 in-place: PASS (calls=2, done=4097)
+NASM 129x129 new: PASS (calls=4, done=16384)
+NASM 129x129 in-place: PASS (calls=4, done=16384)
+NASM 1000x1000 new: PASS (calls=244, done=998001)
+NASM 1000x1000 in-place: PASS (calls=244, done=998001)
+Inline 1x1 new: PASS (calls=1, done=0)
+Inline 1x1 in-place: PASS (calls=1, done=0)
+Inline 2x2 new: PASS (calls=1, done=1)
+Inline 2x2 in-place: PASS (calls=1, done=1)
+Inline 2x4096 new: PASS (calls=1, done=4095)
+Inline 2x4096 in-place: PASS (calls=1, done=4095)
+Inline 2x4097 new: PASS (calls=1, done=4096)
+Inline 2x4097 in-place: PASS (calls=1, done=4096)
+Inline 2x4098 new: PASS (calls=2, done=4097)
+Inline 2x4098 in-place: PASS (calls=2, done=4097)
+Inline 129x129 new: PASS (calls=4, done=16384)
+Inline 129x129 in-place: PASS (calls=4, done=16384)
+Inline 1000x1000 new: PASS (calls=244, done=998001)
+Inline 1000x1000 in-place: PASS (calls=244, done=998001)
+
+Passed: 42
+Failed: 0
+=== ABI TESTS ===
+./test_abi
+C ABI: PASS (code=0)
+NASM ABI: PASS (code=0)
+Inline ABI: PASS (code=0)
+
+Passed: 3
+Failed: 0
+=== EXTENDED ABI TESTS ===
+./test_abi_extended
+C | padding=0x00 | rounding=0 | PASS (code=0)
+C | padding=0x00 | rounding=1 | PASS (code=0)
+C | padding=0x00 | rounding=2 | PASS (code=0)
+C | padding=0x00 | rounding=3 | PASS (code=0)
+C | padding=0xA5 | rounding=0 | PASS (code=0)
+C | padding=0xA5 | rounding=1 | PASS (code=0)
+C | padding=0xA5 | rounding=2 | PASS (code=0)
+C | padding=0xA5 | rounding=3 | PASS (code=0)
+C | padding=0xFF | rounding=0 | PASS (code=0)
+C | padding=0xFF | rounding=1 | PASS (code=0)
+C | padding=0xFF | rounding=2 | PASS (code=0)
+C | padding=0xFF | rounding=3 | PASS (code=0)
+NASM | padding=0x00 | rounding=0 | PASS (code=0)
+NASM | padding=0x00 | rounding=1 | PASS (code=0)
+NASM | padding=0x00 | rounding=2 | PASS (code=0)
+NASM | padding=0x00 | rounding=3 | PASS (code=0)
+NASM | padding=0xA5 | rounding=0 | PASS (code=0)
+NASM | padding=0xA5 | rounding=1 | PASS (code=0)
+NASM | padding=0xA5 | rounding=2 | PASS (code=0)
+NASM | padding=0xA5 | rounding=3 | PASS (code=0)
+NASM | padding=0xFF | rounding=0 | PASS (code=0)
+NASM | padding=0xFF | rounding=1 | PASS (code=0)
+NASM | padding=0xFF | rounding=2 | PASS (code=0)
+NASM | padding=0xFF | rounding=3 | PASS (code=0)
+Inline | padding=0x00 | rounding=0 | PASS (code=0)
+Inline | padding=0x00 | rounding=1 | PASS (code=0)
+Inline | padding=0x00 | rounding=2 | PASS (code=0)
+Inline | padding=0x00 | rounding=3 | PASS (code=0)
+Inline | padding=0xA5 | rounding=0 | PASS (code=0)
+Inline | padding=0xA5 | rounding=1 | PASS (code=0)
+Inline | padding=0xA5 | rounding=2 | PASS (code=0)
+Inline | padding=0xA5 | rounding=3 | PASS (code=0)
+Inline | padding=0xFF | rounding=0 | PASS (code=0)
+Inline | padding=0xFF | rounding=1 | PASS (code=0)
+Inline | padding=0xFF | rounding=2 | PASS (code=0)
+Inline | padding=0xFF | rounding=3 | PASS (code=0)
+
+Passed: 36
+Failed: 0
+=== NEGATIVE ABI TESTS ===
+./test_abi_negative
+Register violation: PASS (expected=2, actual=2)
+DF violation: PASS (expected=4, actual=4)
+SSE violation: PASS (expected=8, actual=8)
+FPU violation: PASS (expected=16, actual=16)
+Result pointer violation: PASS (expected=32, actual=32)
+
+Passed: 5
+Failed: 0
+=== GUARD PAGE TESTS ===
+./test_guard
+C 1x1 row=0 col=0 left new: PASS
+C 1x1 row=0 col=0 left in-place: PASS
+C 1x1 row=0 col=0 right new: PASS
+C 1x1 row=0 col=0 right in-place: PASS
+C 1x1 row=0 col=0 left new: PASS
+C 1x1 row=0 col=0 left in-place: PASS
+C 1x1 row=0 col=0 right new: PASS
+C 1x1 row=0 col=0 right in-place: PASS
+C 1x5 row=0 col=0 left new: PASS
+C 1x5 row=0 col=0 left in-place: PASS
+C 1x5 row=0 col=0 right new: PASS
+C 1x5 row=0 col=0 right in-place: PASS
+C 1x5 row=0 col=4 left new: PASS
+C 1x5 row=0 col=4 left in-place: PASS
+C 1x5 row=0 col=4 right new: PASS
+C 1x5 row=0 col=4 right in-place: PASS
+C 5x1 row=0 col=0 left new: PASS
+C 5x1 row=0 col=0 left in-place: PASS
+C 5x1 row=0 col=0 right new: PASS
+C 5x1 row=0 col=0 right in-place: PASS
+C 5x1 row=4 col=0 left new: PASS
+C 5x1 row=4 col=0 left in-place: PASS
+C 5x1 row=4 col=0 right new: PASS
+C 5x1 row=4 col=0 right in-place: PASS
+C 2x2 row=0 col=0 left new: PASS
+C 2x2 row=0 col=0 left in-place: PASS
+C 2x2 row=0 col=0 right new: PASS
+C 2x2 row=0 col=0 right in-place: PASS
+C 2x2 row=1 col=1 left new: PASS
+C 2x2 row=1 col=1 left in-place: PASS
+C 2x2 row=1 col=1 right new: PASS
+C 2x2 row=1 col=1 right in-place: PASS
+C 3x5 row=0 col=0 left new: PASS
+C 3x5 row=0 col=0 left in-place: PASS
+C 3x5 row=0 col=0 right new: PASS
+C 3x5 row=0 col=0 right in-place: PASS
+C 3x5 row=2 col=4 left new: PASS
+C 3x5 row=2 col=4 left in-place: PASS
+C 3x5 row=2 col=4 right new: PASS
+C 3x5 row=2 col=4 right in-place: PASS
+C 17x19 row=0 col=0 left new: PASS
+C 17x19 row=0 col=0 left in-place: PASS
+C 17x19 row=0 col=0 right new: PASS
+C 17x19 row=0 col=0 right in-place: PASS
+C 17x19 row=16 col=18 left new: PASS
+C 17x19 row=16 col=18 left in-place: PASS
+C 17x19 row=16 col=18 right new: PASS
+C 17x19 row=16 col=18 right in-place: PASS
+C 129x129 row=0 col=0 left new: PASS
+C 129x129 row=0 col=0 left in-place: PASS
+C 129x129 row=0 col=0 right new: PASS
+C 129x129 row=0 col=0 right in-place: PASS
+C 129x129 row=128 col=128 left new: PASS
+C 129x129 row=128 col=128 left in-place: PASS
+C 129x129 row=128 col=128 right new: PASS
+C 129x129 row=128 col=128 right in-place: PASS
+NASM 1x1 row=0 col=0 left new: PASS
+NASM 1x1 row=0 col=0 left in-place: PASS
+NASM 1x1 row=0 col=0 right new: PASS
+NASM 1x1 row=0 col=0 right in-place: PASS
+NASM 1x1 row=0 col=0 left new: PASS
+NASM 1x1 row=0 col=0 left in-place: PASS
+NASM 1x1 row=0 col=0 right new: PASS
+NASM 1x1 row=0 col=0 right in-place: PASS
+NASM 1x5 row=0 col=0 left new: PASS
+NASM 1x5 row=0 col=0 left in-place: PASS
+NASM 1x5 row=0 col=0 right new: PASS
+NASM 1x5 row=0 col=0 right in-place: PASS
+NASM 1x5 row=0 col=4 left new: PASS
+NASM 1x5 row=0 col=4 left in-place: PASS
+NASM 1x5 row=0 col=4 right new: PASS
+NASM 1x5 row=0 col=4 right in-place: PASS
+NASM 5x1 row=0 col=0 left new: PASS
+NASM 5x1 row=0 col=0 left in-place: PASS
+NASM 5x1 row=0 col=0 right new: PASS
+NASM 5x1 row=0 col=0 right in-place: PASS
+NASM 5x1 row=4 col=0 left new: PASS
+NASM 5x1 row=4 col=0 left in-place: PASS
+NASM 5x1 row=4 col=0 right new: PASS
+NASM 5x1 row=4 col=0 right in-place: PASS
+NASM 2x2 row=0 col=0 left new: PASS
+NASM 2x2 row=0 col=0 left in-place: PASS
+NASM 2x2 row=0 col=0 right new: PASS
+NASM 2x2 row=0 col=0 right in-place: PASS
+NASM 2x2 row=1 col=1 left new: PASS
+NASM 2x2 row=1 col=1 left in-place: PASS
+NASM 2x2 row=1 col=1 right new: PASS
+NASM 2x2 row=1 col=1 right in-place: PASS
+NASM 3x5 row=0 col=0 left new: PASS
+NASM 3x5 row=0 col=0 left in-place: PASS
+NASM 3x5 row=0 col=0 right new: PASS
+NASM 3x5 row=0 col=0 right in-place: PASS
+NASM 3x5 row=2 col=4 left new: PASS
+NASM 3x5 row=2 col=4 left in-place: PASS
+NASM 3x5 row=2 col=4 right new: PASS
+NASM 3x5 row=2 col=4 right in-place: PASS
+NASM 17x19 row=0 col=0 left new: PASS
+NASM 17x19 row=0 col=0 left in-place: PASS
+NASM 17x19 row=0 col=0 right new: PASS
+NASM 17x19 row=0 col=0 right in-place: PASS
+NASM 17x19 row=16 col=18 left new: PASS
+NASM 17x19 row=16 col=18 left in-place: PASS
+NASM 17x19 row=16 col=18 right new: PASS
+NASM 17x19 row=16 col=18 right in-place: PASS
+NASM 129x129 row=0 col=0 left new: PASS
+NASM 129x129 row=0 col=0 left in-place: PASS
+NASM 129x129 row=0 col=0 right new: PASS
+NASM 129x129 row=0 col=0 right in-place: PASS
+NASM 129x129 row=128 col=128 left new: PASS
+NASM 129x129 row=128 col=128 left in-place: PASS
+NASM 129x129 row=128 col=128 right new: PASS
+NASM 129x129 row=128 col=128 right in-place: PASS
+Inline 1x1 row=0 col=0 left new: PASS
+Inline 1x1 row=0 col=0 left in-place: PASS
+Inline 1x1 row=0 col=0 right new: PASS
+Inline 1x1 row=0 col=0 right in-place: PASS
+Inline 1x1 row=0 col=0 left new: PASS
+Inline 1x1 row=0 col=0 left in-place: PASS
+Inline 1x1 row=0 col=0 right new: PASS
+Inline 1x1 row=0 col=0 right in-place: PASS
+Inline 1x5 row=0 col=0 left new: PASS
+Inline 1x5 row=0 col=0 left in-place: PASS
+Inline 1x5 row=0 col=0 right new: PASS
+Inline 1x5 row=0 col=0 right in-place: PASS
+Inline 1x5 row=0 col=4 left new: PASS
+Inline 1x5 row=0 col=4 left in-place: PASS
+Inline 1x5 row=0 col=4 right new: PASS
+Inline 1x5 row=0 col=4 right in-place: PASS
+Inline 5x1 row=0 col=0 left new: PASS
+Inline 5x1 row=0 col=0 left in-place: PASS
+Inline 5x1 row=0 col=0 right new: PASS
+Inline 5x1 row=0 col=0 right in-place: PASS
+Inline 5x1 row=4 col=0 left new: PASS
+Inline 5x1 row=4 col=0 left in-place: PASS
+Inline 5x1 row=4 col=0 right new: PASS
+Inline 5x1 row=4 col=0 right in-place: PASS
+Inline 2x2 row=0 col=0 left new: PASS
+Inline 2x2 row=0 col=0 left in-place: PASS
+Inline 2x2 row=0 col=0 right new: PASS
+Inline 2x2 row=0 col=0 right in-place: PASS
+Inline 2x2 row=1 col=1 left new: PASS
+Inline 2x2 row=1 col=1 left in-place: PASS
+Inline 2x2 row=1 col=1 right new: PASS
+Inline 2x2 row=1 col=1 right in-place: PASS
+Inline 3x5 row=0 col=0 left new: PASS
+Inline 3x5 row=0 col=0 left in-place: PASS
+Inline 3x5 row=0 col=0 right new: PASS
+Inline 3x5 row=0 col=0 right in-place: PASS
+Inline 3x5 row=2 col=4 left new: PASS
+Inline 3x5 row=2 col=4 left in-place: PASS
+Inline 3x5 row=2 col=4 right new: PASS
+Inline 3x5 row=2 col=4 right in-place: PASS
+Inline 17x19 row=0 col=0 left new: PASS
+Inline 17x19 row=0 col=0 left in-place: PASS
+Inline 17x19 row=0 col=0 right new: PASS
+Inline 17x19 row=0 col=0 right in-place: PASS
+Inline 17x19 row=16 col=18 left new: PASS
+Inline 17x19 row=16 col=18 left in-place: PASS
+Inline 17x19 row=16 col=18 right new: PASS
+Inline 17x19 row=16 col=18 right in-place: PASS
+Inline 129x129 row=0 col=0 left new: PASS
+Inline 129x129 row=0 col=0 left in-place: PASS
+Inline 129x129 row=0 col=0 right new: PASS
+Inline 129x129 row=0 col=0 right in-place: PASS
+Inline 129x129 row=128 col=128 left new: PASS
+Inline 129x129 row=128 col=128 left in-place: PASS
+Inline 129x129 row=128 col=128 right new: PASS
+Inline 129x129 row=128 col=128 right in-place: PASS
+
+Passed: 168
+Failed: 0
+=== CLI TESTS ===
+./test_cli
+Normal matrix c new: PASS
+Normal matrix c in-place: PASS
+Normal matrix asm new: PASS
+Normal matrix asm in-place: PASS
+Normal matrix inline new: PASS
+Normal matrix inline in-place: PASS
+Zero rows: PASS
+Zero columns: PASS
+One row: PASS
+One column: PASS
+One element: PASS
+Full int32 range: PASS
+Minimum int32: PASS
+Maximum int32: PASS
+Constant zero: PASS
+Constant minus one: PASS
+Invalid range: PASS
+Invalid row: PASS
+Invalid column: PASS
+Negative size: PASS
+Negative index: PASS
+Non-numeric size: PASS
+Missing arguments: PASS
+Unknown option: PASS
+Invalid implementation: PASS
+Invalid seed: PASS
+Missing seed value: PASS
+Value overflow: PASS
+Matrix size overflow: PASS
+Byte size overflow: PASS
+Large matrix: PASS
+Help: PASS
+Missing all arguments: PASS
+
+Passed: 33
+Failed: 0
+Total: 33
+=== STATIC LIBRARY ===
+./lab_static 4 4 1 2 --seed 12345 --quiet
+Seed: 12345
+Implementation: asm
+Mode: new
+Status: 0
+Result dimensions: 3 x 3
+Processed: 9
+=== DYNAMIC LIBRARY ===
+./lab_dynamic 4 4 1 2 --seed 12345 --quiet
+Seed: 12345
+Implementation: asm
+Mode: new
+Status: 0
+Result dimensions: 3 x 3
+Processed: 9
+=== ALL TESTS PASSED ===

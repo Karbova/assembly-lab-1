@@ -1,0 +1,61 @@
+
+# macOS
+.DS_Store
+._*
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.out
+
+# Temporary files
+*.tmp
+*.old
+*.swp
+*~
+__pycache__/
+
+# Generated offsets
+/part2/offsets.inc
+
+# Part 1 executables
+/part1/main
+/part1/selftest
+
+# Part 2 executables
+/part2/lab
+/part2/lab_static
+/part2/lab_dynamic
+/part2/lab_san
+/part2/gen_offsets
+/part2/demo
+/part2/benchmark
+/part2/benchmark_all
+/part2/overlap
+/part2/overlap_asan
+/part2/clobber_O0
+/part2/clobber_O2
+
+# Compiled tests (keep C sources)
+/part2/test_*
+!/part2/test_*.c
+!/part2/test_*.py
+
+# Backup source files
+/part2/abi_check_old.asm
+/part2/test_abi_old.c
+
+# Temporary test output
+/part2/cli_case_output.txt
+
+# Crash dumps
+core
+core.*
+
+# Keep test reports
+!/part2/test_*.txt
+
+# Unnecessary working files
+/part2/x

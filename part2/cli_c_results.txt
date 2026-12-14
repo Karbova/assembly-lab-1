@@ -1,0 +1,37 @@
+Normal matrix c new: PASS
+Normal matrix c in-place: PASS
+Normal matrix asm new: PASS
+Normal matrix asm in-place: PASS
+Normal matrix inline new: PASS
+Normal matrix inline in-place: PASS
+Zero rows: PASS
+Zero columns: PASS
+One row: PASS
+One column: PASS
+One element: PASS
+Full int32 range: PASS
+Minimum int32: PASS
+Maximum int32: PASS
+Constant zero: PASS
+Constant minus one: PASS
+Invalid range: PASS
+Invalid row: PASS
+Invalid column: PASS
+Negative size: PASS
+Negative index: PASS
+Non-numeric size: PASS
+Missing arguments: PASS
+Unknown option: PASS
+Invalid implementation: PASS
+Invalid seed: PASS
+Missing seed value: PASS
+Value overflow: PASS
+Matrix size overflow: PASS
+Byte size overflow: PASS
+Large matrix: PASS
+Help: PASS
+Missing all arguments: PASS
+
+Passed: 33
+Failed: 0
+Total: 33

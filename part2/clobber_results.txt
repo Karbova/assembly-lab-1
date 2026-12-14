@@ -1,0 +1,6 @@
+Optimization -O0:
+Bad clobber: 42
+Good clobber: 42
+Optimization -O2:
+Bad clobber: 10
+Good clobber: 42
