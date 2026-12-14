@@ -1,0 +1,2 @@
+gcc -Isrc -std=c11 -Wall -Wextra -O2 -g -MMD -MP -c src/reference.c -o build/reference.o
+gcc  build/inline.o build/main.o build/reference.o build/solve.o  -o bin/lab

@@ -1,0 +1,7 @@
+build/inline.o: src/inline.c src/lab.h
+src/lab.h:
+build/main.o: src/main.c src/lab.h src/rng.h
+src/lab.h:
+src/rng.h:
+build/reference.o: src/reference.c src/lab.h
+src/lab.h:

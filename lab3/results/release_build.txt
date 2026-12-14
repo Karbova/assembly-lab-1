@@ -1,0 +1,10 @@
+mkdir -p build/release
+gcc -Isrc -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/inline.c -o build/release/inline.o
+gcc -Isrc -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/main.c -o build/release/main.o
+gcc -Isrc -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/reference.c -o build/release/reference.o
+gcc -Isrc -std=c11 -Wall -Wextra -O3 -DNDEBUG src/gen_offsets.c -o build/release/gen_offsets
+build/release/gen_offsets > build/release/offsets.inc.tmp
+mv build/release/offsets.inc.tmp build/release/offsets.inc
+nasm -f elf64 -g -F dwarf -Ibuild/release/ src/solve.asm -o build/release/solve.o
+mkdir -p bin/release
+gcc  build/release/inline.o build/release/main.o build/release/reference.o build/release/solve.o  -o bin/release/lab

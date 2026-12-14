@@ -1,0 +1,5 @@
+mkdir -p build/macos-arm64/release/c/random/log0
+clang -Isrc -DIMPL_C -DINPUT_RANDOM -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/main.c -o build/macos-arm64/release/c/random/log0/main.o
+clang -Isrc -DIMPL_C -DINPUT_RANDOM -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/reference.c -o build/macos-arm64/release/c/random/log0/reference.o
+mkdir -p bin/macos-arm64/release/c/random/log0
+clang  build/macos-arm64/release/c/random/log0/main.o build/macos-arm64/release/c/random/log0/reference.o  -o bin/macos-arm64/release/c/random/log0/lab

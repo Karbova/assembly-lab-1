@@ -1,0 +1,5 @@
+mkdir -p build/release/c
+gcc -Isrc -DIMPL_C -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/main.c -o build/release/c/main.o
+gcc -Isrc -DIMPL_C -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/reference.c -o build/release/c/reference.o
+mkdir -p bin/release/c
+gcc  build/release/c/main.o build/release/c/reference.o  -o bin/release/c/lab

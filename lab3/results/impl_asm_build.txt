@@ -1,0 +1,8 @@
+mkdir -p build/release/asm
+gcc -Isrc -DIMPL_ASM -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/main.c -o build/release/asm/main.o
+gcc -Isrc -DIMPL_ASM -std=c11 -Wall -Wextra -O3 -DNDEBUG src/gen_offsets.c -o build/release/asm/gen_offsets
+build/release/asm/gen_offsets > build/release/asm/offsets.inc.tmp
+mv build/release/asm/offsets.inc.tmp build/release/asm/offsets.inc
+nasm -f elf64 -g -F dwarf -Ibuild/release/asm/ src/solve.asm -o build/release/asm/solve.o
+mkdir -p bin/release/asm
+gcc  build/release/asm/main.o build/release/asm/solve.o  -o bin/release/asm/lab

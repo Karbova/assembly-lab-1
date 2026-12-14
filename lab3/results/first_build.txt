@@ -1,0 +1,8 @@
+gcc -Isrc -std=c11 -Wall -Wextra -O2 -g -MMD -MP -c src/inline.c -o build/inline.o
+gcc -Isrc -std=c11 -Wall -Wextra -O2 -g -MMD -MP -c src/main.c -o build/main.o
+gcc -Isrc -std=c11 -Wall -Wextra -O2 -g -MMD -MP -c src/reference.c -o build/reference.o
+gcc -Isrc -std=c11 -Wall -Wextra -O2 -g src/gen_offsets.c -o build/gen_offsets
+build/gen_offsets > build/offsets.inc.tmp
+mv build/offsets.inc.tmp build/offsets.inc
+nasm -f elf64 -g -F dwarf -Ibuild/ src/solve.asm -o build/solve.o
+gcc  build/inline.o build/main.o build/reference.o build/solve.o  -o bin/lab

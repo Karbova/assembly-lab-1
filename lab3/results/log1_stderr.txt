@@ -1,0 +1,7 @@
+[LOG] Matrix dimensions: 4 x 4
+[LOG] Delete row: 1, column: 2
+[LOG] Selected implementation: asm
+[LOG] Starting matrix processing
+[LOG] Processed elements: 9
+[LOG] Processing finished, status: 0
+[LOG] Memory released

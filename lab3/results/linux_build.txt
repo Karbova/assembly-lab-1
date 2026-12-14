@@ -1,0 +1,8 @@
+mkdir -p build/linux-x86_64/release/asm/random/log0
+gcc -Isrc -DIMPL_ASM -DINPUT_RANDOM -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/main.c -o build/linux-x86_64/release/asm/random/log0/main.o
+gcc -Isrc -DIMPL_ASM -DINPUT_RANDOM -std=c11 -Wall -Wextra -O3 -DNDEBUG src/gen_offsets.c -o build/linux-x86_64/release/asm/random/log0/gen_offsets
+build/linux-x86_64/release/asm/random/log0/gen_offsets > build/linux-x86_64/release/asm/random/log0/offsets.inc.tmp
+mv build/linux-x86_64/release/asm/random/log0/offsets.inc.tmp build/linux-x86_64/release/asm/random/log0/offsets.inc
+nasm -f elf64 -g -F dwarf -Ibuild/linux-x86_64/release/asm/random/log0/ src/solve.asm -o build/linux-x86_64/release/asm/random/log0/solve.o
+mkdir -p bin/linux-x86_64/release/asm/random/log0
+gcc  build/linux-x86_64/release/asm/random/log0/main.o build/linux-x86_64/release/asm/random/log0/solve.o  -o bin/linux-x86_64/release/asm/random/log0/lab

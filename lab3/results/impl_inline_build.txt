@@ -1,0 +1,5 @@
+mkdir -p build/release/inline
+gcc -Isrc -DIMPL_INLINE -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/main.c -o build/release/inline/main.o
+gcc -Isrc -DIMPL_INLINE -std=c11 -Wall -Wextra -O3 -DNDEBUG -MMD -MP -c src/inline.c -o build/release/inline/inline.o
+mkdir -p bin/release/inline
+gcc  build/release/inline/main.o build/release/inline/inline.o  -o bin/release/inline/lab

@@ -1,0 +1,17 @@
+./bin/macos-arm64/release/c/random/log0/lab 4 4 1 2 --seed 12345
+Input: random
+Seed: 12345
+Implementation: c
+Mode: new
+Original matrix:
+         -32          62         -43          20
+         -52         -24          76          43
+          72         -75          55          65
+         -84         -92          -3          44
+Status: 0
+Result dimensions: 3 x 3
+Processed: 9
+Result matrix:
+         -32          62          20
+          72         -75          65
+         -84         -92          44

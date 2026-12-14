@@ -1,0 +1,100 @@
+[PASS] debug/c/random/log0
+[PASS] debug/c/random/log1
+[PASS] debug/c/console/log0
+[PASS] debug/c/console/log1
+[PASS] debug/c/file/log0
+[PASS] debug/c/file/log1
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] debug/asm/random/log0: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] debug/asm/random/log1: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] debug/asm/console/log0: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] debug/asm/console/log1: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] debug/asm/file/log0: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] debug/asm/file/log1: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[PASS] debug/inline/random/log0
+[PASS] debug/inline/random/log1
+[PASS] debug/inline/console/log0
+[PASS] debug/inline/console/log1
+[PASS] debug/inline/file/log0
+[PASS] debug/inline/file/log1
+[PASS] release/c/random/log0
+[PASS] release/c/random/log1
+[PASS] release/c/console/log0
+[PASS] release/c/console/log1
+[PASS] release/c/file/log0
+[PASS] release/c/file/log1
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] release/asm/random/log0: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] release/asm/random/log1: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] release/asm/console/log0: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] release/asm/console/log1: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] release/asm/file/log0: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+Traceback (most recent call last):
+  File "/root/lab3/tests/test_configurations.py", line 115, in <module>
+    assert solvers == {expected_symbol}, f"Expected {expected_symbol}, found {sorted(solvers)}"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[FAIL] release/asm/file/log1: Expected solve_asm, found ['solve_asm', 'solve_asm.badarg', 'solve_asm.complete', 'solve_asm.copy_loop', 'solve_asm.copy_segment', 'solve_asm.empty', 'solve_asm.finish', 'solve_asm.next_row', 'solve_asm.overflow', 'solve_asm.reset_pending', 'solve_asm.row_loop', 'solve_asm.segment_done', 'solve_asm.success']
+[PASS] release/inline/random/log0
+[PASS] release/inline/random/log1
+[PASS] release/inline/console/log0
+[PASS] release/inline/console/log1
+[PASS] release/inline/file/log0
+[PASS] release/inline/file/log1
+
+Total:  36
+Passed: 24
+Failed: 12

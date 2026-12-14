@@ -1,0 +1,5 @@
+build/inline.o | size=8272 bytes | modified=2026-12-14 10:01:21.700782396 +0000
+build/main.o | size=29208 bytes | modified=2026-12-14 10:01:22.838102635 +0000
+build/reference.o | size=8384 bytes | modified=2026-12-14 10:01:23.690619103 +0000
+build/solve.o | size=3264 bytes | modified=2026-12-14 10:01:24.486719421 +0000
+bin/lab | size=35200 bytes | modified=2026-12-14 10:01:24.660976696 +0000

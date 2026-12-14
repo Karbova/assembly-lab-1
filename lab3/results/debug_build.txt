@@ -1,0 +1,10 @@
+mkdir -p build/debug
+gcc -Isrc -std=c11 -Wall -Wextra -O0 -g3 -DDEBUG -MMD -MP -c src/inline.c -o build/debug/inline.o
+gcc -Isrc -std=c11 -Wall -Wextra -O0 -g3 -DDEBUG -MMD -MP -c src/main.c -o build/debug/main.o
+gcc -Isrc -std=c11 -Wall -Wextra -O0 -g3 -DDEBUG -MMD -MP -c src/reference.c -o build/debug/reference.o
+gcc -Isrc -std=c11 -Wall -Wextra -O0 -g3 -DDEBUG src/gen_offsets.c -o build/debug/gen_offsets
+build/debug/gen_offsets > build/debug/offsets.inc.tmp
+mv build/debug/offsets.inc.tmp build/debug/offsets.inc
+nasm -f elf64 -g -F dwarf -Ibuild/debug/ src/solve.asm -o build/debug/solve.o
+mkdir -p bin/debug
+gcc  build/debug/inline.o build/debug/main.o build/debug/reference.o build/debug/solve.o  -o bin/debug/lab
